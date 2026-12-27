@@ -1,8 +1,5 @@
-[Presets]
-lastLoadedInputPreset=My Mic Noise Setup
-
 [StreamInputs]
-inputDevice=alsa_input.usb-DCMT_Technology_USB_Condenser_Microphone_214b206000000178-00.mono-fallback
+inputDevice=alsa_input.usb-DCMT_Technology_USB_Condenser_Microphone_214b206000000178-00.pro-input-0
 mostUsedPresets=My Mic Noise Setup
 plugins=rnnoise#0,loudness#0
 usedPresets=My Mic Noise Setup:1
@@ -10,7 +7,7 @@ visiblePage=pluginsPage
 visiblePlugin=rnnoise#0
 
 [StreamOutputs]
-outputDevice=alsa_output.pci-0000_30_00.6.analog-stereo
+outputDevice=alsa_output.pci-0000_30_00.6.pro-output-0
 visiblePage=pluginsPage
 
 [Window]

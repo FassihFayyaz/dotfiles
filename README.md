@@ -1,9 +1,11 @@
 # Dotfiles
 
-Personal dotfiles for my Arch Linux + niri + Noctalia setup.
+Personal dotfiles for my Arch Linux + Umbriel + Noctalia setup.
 
 ## What's included
 
+- **umbriel** — Wayland compositor config (`config.toml` + Noctalia theme)
+- **noctalia** — Noctalia v5 shell settings (`settings.toml`)
 - **niri** — compositor config (split into `cfg/*.kdl`)
 - **alacritty** — terminal config + Noctalia theme
 - **fastfetch** — system info config + Noctalia theme
@@ -15,6 +17,7 @@ Personal dotfiles for my Arch Linux + niri + Noctalia setup.
 - **nwg-look** — GTK appearance settings
 - **mpv** — media player config
 - **xfce4** — Thunar helper settings
+- **fixes** — post-install helper scripts (ignored by Stow via `.stow-local-ignore`)
 
 ## Install
 

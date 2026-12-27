@@ -1,7 +1,7 @@
 [general]
 live_config_reload = true
 import = [
-    "~/.config/alacritty/themes/noctalia.toml"
+    "~/.config/alacritty/themes/noctalia.toml",
 ]
 
 [font]

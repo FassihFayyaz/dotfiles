@@ -1,0 +1,246 @@
+config_version = 20
+
+[audio]
+enable_overdrive = true
+
+[bar.default]
+background_opacity = 0.97
+capsule = true
+capsule_border_width = 0.0
+capsule_fill = "surface_container"
+capsule_opacity = 0.97
+capsule_padding = 10.0
+capsule_radius = 4.0
+capsule_thickness = 0.85
+center = [ "workspaces" ]
+concave_edge_corners = false
+end = [ "bar_2", "clock", "bar", "warp", "screenshot", "mic-denoise", "network", "tray", "control-center" ]
+margin_edge = 0
+margin_ends = 0
+padding = 4
+position = "top"
+radius = 0
+radius_bottom_left = 0
+radius_bottom_right = 0
+radius_top_left = 0
+radius_top_right = 0
+shadow = false
+start = [ "launcher", "wallpaper", "bar_3", "active_window", "audio_visualizer" ]
+thickness = 30
+widget_spacing = 6
+
+[hot_corners]
+enabled = true
+
+    [hot_corners.top_right]
+    action = "command"
+    command = "overview-toggle"
+
+[location]
+address = "Multan Pakistan"
+
+[lockscreen]
+fingerprint = false
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@DP-3", "lockscreen-login-box@DP-2" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-2"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "DP-2"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-2".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-3"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "DP-3"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-3".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[nightlight]
+enabled = true
+
+[plugin_settings."bekiryildirimcode/prayer-times"]
+city = "Multan"
+country = "Pakistan"
+location_mode = "city"
+method = "1"
+school = "0"
+
+[plugin_settings."levi/warp"]
+manage_daemon = true
+
+[plugins]
+enabled = [
+    "noctalia/wallhaven",
+    "levi/warp",
+    "bekiryildirimcode/prayer-times",
+    "riversyx/noctaproton-vpn",
+    "goldesquemoon/mic-denoise",
+    "noctalia/umbriel-companion"
+]
+
+[shell]
+avatar_path = "/home/fassih/Pictures/ProfilePic.jpg"
+font_family = "JetBrainsMono NF"
+lang = "en"
+polkit_agent = true
+polkit_colorize_icons = true
+umbriel_audio_provider_enabled = true
+
+    [shell.animation]
+    speed = 2.0000000298023224
+
+    [shell.greeter_sync]
+    auto_sync = true
+
+    [shell.shadow]
+    alpha = 0.7999999821186066
+
+[theme]
+builtin = "Noctalia"
+community_palette = "Oxocarbon"
+source = "wallpaper"
+wallpaper_scheme = "m3-tonal-spot"
+
+    [theme.templates]
+    builtin_ids = [ "alacritty", "btop", "gtk3", "gtk4", "kitty", "luciole", "qt", "umbriel" ]
+    community_ids = [
+        "antigravity",
+        "codex",
+        "opencode",
+        "t3code",
+        "brave-origin",
+        "pywalfox",
+        "zen-browser",
+        "discord",
+        "telegram",
+        "obsidian",
+        "zed",
+        "fuzzel",
+        "fastfetch",
+        "obs",
+        "qbittorrent",
+        "stremio-enhanced",
+        "papirus-icons",
+        "eza",
+        "fzf",
+        "starship"
+    ]
+
+[wallpaper]
+directory = "/home/fassih/Pictures/Wallpapers"
+
+    [wallpaper.default]
+    path = "/home/fassih/Pictures/Wallpapers/comet.jpg"
+
+    [wallpaper.last]
+    path = "/home/fassih/Pictures/Wallpapers/comet.jpg"
+
+    [wallpaper.monitors.DP-2]
+    path = "/home/fassih/Pictures/Wallpapers/comet.jpg"
+
+    [wallpaper.monitors.DP-3]
+    path = "/home/fassih/Pictures/Wallpapers/comet.jpg"
+
+[widget.active_window]
+icon_size = 14.0
+max_length = 220.0
+min_length = 60.0
+title_scroll = "none"
+type = "active_window"
+
+[widget.bar]
+type = "riversyx/noctaproton-vpn:bar"
+
+[widget.bar_2]
+type = "bekiryildirimcode/prayer-times:bar"
+
+[widget.bar_3]
+type = "noctalia/umbriel-companion:bar"
+
+[widget.clock]
+format = "{:%d %B | %I:%M %p}"
+type = "clock"
+
+[widget.control-center]
+glyph = "settings"
+type = "control-center"
+
+[widget.launcher]
+color = "primary"
+custom_image = "/home/fassih/Pictures/favicon-dark.svg"
+glyph = "U+F08C7"
+type = "launcher"
+
+[widget.mic-denoise]
+type = "goldesquemoon/mic-denoise:mic-denoise"
+
+[widget.network]
+show_label = false
+
+[widget.wallhaven]
+type = "noctalia/wallhaven:wallhaven"
+
+[widget.warp]
+type = "levi/warp:warp"
+
+[widget.workspaces]
+capsule_radius = 4.0
+label_source = "id"
+show_labels = true
+style = "regular"
+type = "workspaces"
